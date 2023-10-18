@@ -6,7 +6,7 @@ Australia, a land of extremes, is no stranger to the challenges posed by its uni
 ### The Marvel Homes Difference
 In the heart of this transformative movement is Marvel Homes, a certified passive house builder and a leading healthy home builder. With a deep commitment to innovation and environmental responsibility, Marvel Homes is at the forefront of Australia's eco-friendly living evolution.
 
-**C[Certified Passive House Builder](https://marvelhomes.com.au/)**
+**[Certified Passive House Builder](https://marvelhomes.com.au/)**
 Marvel Homes takes pride in being a certified passive house builder. But what exactly does that mean, and why is it essential for eco-friendly living in Australia?
 
 ### What Is a Certified Passive House?
@@ -14,7 +14,9 @@ A certified passive house, also known as a "Passivhaus" in Europe, is a home tha
 
 ### Why Choose a Certified Passive House Builder?
 **1.	Expertise in Energy Efficiency:** Certified passive house builders, like Marvel Homes, have a deep understanding of the principles behind these energy-efficient homes. They know how to design and construct houses that maximize energy savings.
+
 **2.	Exceptional Comfort:** Passive houses prioritize indoor comfort. With superior insulation and ventilation, they maintain a consistent and pleasant indoor climate year-round. This is especially important in a country like Australia, where extreme temperatures are common.
+
 **3.	Lower Utility Bills:** The energy savings offered by certified passive houses can significantly reduce utility bills. This means that homeowners can enjoy a high level of comfort without the financial burden of exorbitant energy costs.
 
 ### Leading Healthy Home Builder
@@ -25,7 +27,9 @@ A healthy home is a living space that promotes the well-being of its occupants. 
 
 ### Why Choose a Leading Healthy Home Builder?
 **1.	Improved Indoor Air Quality:** Healthy homes are designed to have superior indoor air quality. Marvel Homes ensures that the air you breathe is clean and free from harmful pollutants, benefiting the health and well-being of your family.
+
 **2.	Enhanced Comfort:** Healthy homes, much like passive houses, prioritize thermal comfort. This means that you'll experience a higher level of comfort, and the peace of mind that your home is a safe and healthy environment.
+
 **3.	Reduced Environmental Impact**: The building materials and construction techniques used by leading healthy home builders, like Marvel Homes, are environmentally responsible. This reduces the environmental impact of your home and contributes to a more sustainable future.
 
 ### Marvel Homes: Building a Greener Future
